@@ -1,0 +1,43 @@
+Summary: Artificial Intelligence in Education—Promise, Practice, Pragmatics
+
+- Overview: AI has become a core educational tool alongside textbooks and LMSs. It can enhance pedagogy, save time, and increase access, but can also introduce bias, privacy risks, and trust issues if misused.
+
+- What AI in education includes: adaptive/predictive systems, generative models, learning analytics, tutoring/chat assistants, automation for grading/planning, and accessibility tech.
+
+- What it does well:
+  - Learners: personalized practice/feedback, writing/language help, STEM/coding support, accessibility features, executive-function aids.
+  - Educators: planning/materials, formative assessment at scale, grading assistance, data-informed insights, translation/family engagement.
+  - Institutions: administrative automation, program evaluation, forecasting.
+
+- Pedagogical implications: balance personalization with classroom coherence; amplify feedback and metacognition; reduce cognitive load with scaffolds; redesign assessments toward authentic, process-based work; teach AI literacy.
+
+- Evidence: Adaptive/tutoring tools show positive but variable effects; generative AI tutors are promising yet error-prone; teachers save time but reallocate it to review; equity gains depend on access and AI literacy.
+
+- Opportunities: accessibility by design, just-in-time support, scalable differentiation, PD at scale, low-cost translation/localization.
+
+- Risks: inaccuracies and overconfidence, bias, privacy/surveillance harms, academic integrity challenges (detectors are unreliable), overdependence, labor impacts, security threats, environmental costs.
+
+- Law/policy/ethics: FERPA/COPPA/GDPR govern student data; EU AI Act treats many educational AI uses as high-risk; UNESCO/OECD principles stress equity and transparency; use cautious, proportionate proctoring; require strong procurement and data-use limits.
+
+- Implementation roadmap:
+  1) Governance and clear use policies
+  2) Trustworthy architecture (grounding, access controls, interoperability)
+  3) Pilots with rigorous evaluation
+  4) Invest in people and PD
+  5) Redesign assessment and integrity processes
+  6) Data governance and safety
+  7) Continuous monitoring and improvement
+
+- Classroom strategies: teach AI as content, scaffold AI-supported tasks, calibrate difficulty, require revision/evidence of thinking, support multilingual learners.
+
+- Accessibility/inclusion: apply UDL, integrate assistive tech, ensure cultural/linguistic relevance.
+
+- Cost/sustainability: consider total cost of ownership, leverage smaller/open models, protective contracts, track energy use.
+
+- For product teams: ground outputs with citations, align with learning science, design for safety, measure learning impact, be transparent.
+
+- Vendor questions: data practices, security, impact/equity evidence, bias/accessibility testing, curriculum grounding, human-in-the-loop controls, interoperability, full cost and roadmap.
+
+- Future directions: multimodal/embodied learning, agentive systems, privacy-preserving on-device AI, advanced assessment, lifelong learning, robotics.
+
+- Bottom line: AI’s value depends on human judgment, pedagogy, and governance. When aligned to clear goals, grounded in quality content, transparent, rights-respecting, and teacher-centered, AI can widen access, personalize learning, and strengthen feedback.
